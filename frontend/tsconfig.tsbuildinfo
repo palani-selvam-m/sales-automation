@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/defaults.ts","./src/main.tsx","./src/types.ts","./src/components/campaigndetail.tsx","./src/components/campaignform.tsx","./src/components/campaignlist.tsx","./src/components/signalbars.tsx","./src/components/statusbadge.tsx"],"version":"5.9.3"}
